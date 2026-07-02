@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pricing &amp; Experience | The Pick Pot</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#ffdad2",
+                    "on-primary-container": "#76a8a7",
+                    "tertiary": "#460a00",
+                    "background": "#fdf9ee",
+                    "surface-bright": "#fdf9ee",
+                    "secondary": "#7c5800",
+                    "on-secondary-container": "#6b4b00",
+                    "on-tertiary-fixed-variant": "#8a1d00",
+                    "inverse-on-surface": "#f4f1e6",
+                    "on-error": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#9dd0cf",
+                    "on-background": "#1c1c15",
+                    "tertiary-fixed-dim": "#ffb4a2",
+                    "on-tertiary-container": "#ff7553",
+                    "tertiary-container": "#6c1400",
+                    "primary-container": "#003d3d",
+                    "secondary-container": "#feb700",
+                    "on-tertiary-fixed": "#3c0700",
+                    "surface-tint": "#356666",
+                    "on-surface-variant": "#404848",
+                    "primary-fixed": "#b9eceb",
+                    "outline-variant": "#c0c8c7",
+                    "on-secondary": "#ffffff",
+                    "primary": "#002626",
+                    "on-secondary-fixed": "#271900",
+                    "surface-container": "#f1eee3",
+                    "secondary-fixed": "#ffdea8",
+                    "on-surface": "#1c1c15",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#ece8dd",
+                    "surface-variant": "#e6e2d8",
+                    "surface-container-low": "#f7f3e8",
+                    "surface-container-highest": "#e6e2d8",
+                    "on-primary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#002020",
+                    "outline": "#707978",
+                    "surface": "#fdf9ee",
+                    "on-secondary-fixed-variant": "#5e4200",
+                    "inverse-surface": "#31312a",
+                    "inverse-primary": "#9dd0cf",
+                    "on-primary-fixed-variant": "#1a4e4e",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#dddacf",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed-dim": "#ffba20"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "unit": "4px",
+                    "border-width": "3px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Bricolage Grotesque"],
+                    "label-md": ["Space Mono"],
+                    "body-md": ["Bricolage Grotesque"],
+                    "headline-lg-mobile": ["Bricolage Grotesque"],
+                    "body-lg": ["Bricolage Grotesque"],
+                    "display-lg": ["Bricolage Grotesque"],
+                    "headline-lg": ["Bricolage Grotesque"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["36px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["20px", {"lineHeight": "30px", "fontWeight": "400"}],
+                    "display-lg": ["72px", {"lineHeight": "76px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "headline-lg": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .sticker-shadow {
+            box-shadow: 6px 6px 0px 0px #000000;
+        }
+        .sticker-shadow-hover:hover {
+            box-shadow: 8px 8px 0px 0px #000000;
+            transform: translate(-2px, -2px);
+        }
+        .squishy-btn:active {
+            transform: scale(0.96);
+            box-shadow: 2px 2px 0px 0px #000000;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-animation {
+            animation: float 4s ease-in-out infinite;
+        }
+        .border-bold {
+            border-width: 3px;
+            border-color: #000000;
+        }
+        .price-card-accent-1 { background-color: #ffba20; } /* Maximum saturation Yellow */
+        .price-card-accent-2 { background-color: #ff7553; } /* Maximum saturation Coral */
+        .price-card-accent-3 { background-color: #b9eceb; } /* Bright Cyan */
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface border-b-bold">
+<nav class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 w-full max-w-7xl mx-auto">
+<div class="text-headline-md font-headline-md font-bold text-primary">The Pick Pot</div>
+<!-- Desktop Links -->
+<div class="hidden md:flex gap-gutter items-center">
+<a class="text-on-surface hover:text-secondary transition-colors duration-200 font-label-md text-label-md uppercase" href="#">Our Mission</a>
+<a class="text-on-surface hover:text-secondary transition-colors duration-200 font-label-md text-label-md uppercase" href="#">Build Your Pot</a>
+<a class="text-primary border-b-bold pb-1 font-label-md text-label-md uppercase" href="#">Pricing</a>
+<a class="text-on-surface hover:text-secondary transition-colors duration-200 font-label-md text-label-md uppercase" href="#find-us">Find Us</a>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-lg border-bold sticker-shadow squishy-btn transition-all duration-150 font-label-md text-label-md uppercase">Build a Pot</button>
+</div>
+<!-- Mobile Menu Icon -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="pt-32">
+<!-- Hero Pricing Header -->
+<section class="px-margin-mobile md:px-margin-desktop mb-16 text-center">
+<span class="bg-secondary-container text-on-secondary-container px-6 py-1 rounded-full border-bold sticker-shadow font-label-md text-label-md uppercase tracking-widest inline-block mb-6">No Scales. No Stress.</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Simple Pricing for Fresh Picks</h1>
+<p class="max-w-2xl mx-auto text-body-lg font-body-lg text-on-surface-variant">
+            Whether you're after a quick snack or a full-on feast, we’ve made it easy. Pick your size, point at your favorite ingredients, and we do the rest.
+        </p>
+</section>
+<!-- Pricing Cards Section -->
+<section class="px-margin-mobile md:px-margin-desktop mb-24">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter max-w-7xl mx-auto">
+<!-- Small Pot -->
+<div class="price-card-accent-3 border-bold rounded-xl p-6 sticker-shadow-hover transition-all flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">Small</h3>
+<span class="material-symbols-outlined text-primary" style="font-size: 40px;">spa</span>
+</div>
+<p class="text-display-lg font-display-lg mb-6">£5.95</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            Up to 8 picks
+                        </li>
+<li class="flex items-center gap-3 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            1 Signature dressing
+                        </li>
+</ul>
+</div>
+<button class="w-full bg-white text-primary py-4 rounded-lg border-bold sticker-shadow squishy-btn font-label-md text-label-md uppercase">Choose Small</button>
+</div>
+<!-- Regular Pot (Highlighted) -->
+<div class="price-card-accent-1 border-bold rounded-xl p-6 sticker-shadow-hover scale-105 relative z-10 flex flex-col justify-between shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]">
+<div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-primary text-on-primary px-6 py-1 rounded-full border-bold text-label-md font-label-md uppercase tracking-wider whitespace-nowrap z-20">MOST POPULAR</div>
+<div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">Regular</h3>
+<span class="material-symbols-outlined text-primary" style="font-size: 40px; font-variation-settings: 'FILL' 1;">local_florist</span>
+</div>
+<p class="text-display-lg font-display-lg mb-6">£8.95</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            Up to 12 picks
+                        </li>
+<li class="flex items-center gap-3 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            1 Signature dressing
+                        </li>
+<li class="flex items-center gap-3 font-label-md text-label-md text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">stars</span>
+                            Perfect for Lunch
+                        </li>
+</ul>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg border-bold sticker-shadow squishy-btn font-label-md text-label-md uppercase">Choose Regular</button>
+</div>
+<!-- Large Pot -->
+<div class="price-card-accent-2 border-bold rounded-xl p-6 sticker-shadow-hover transition-all flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">Large</h3>
+<span class="material-symbols-outlined text-primary" style="font-size: 40px;">park</span>
+</div>
+<p class="text-display-lg font-display-lg mb-6">£11.95</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            Up to 16 picks
+                        </li>
+<li class="flex items-center gap-3 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            1 Signature dressing
+                        </li>
+</ul>
+</div>
+<button class="w-full bg-white text-primary py-4 rounded-lg border-bold sticker-shadow squishy-btn font-label-md text-label-md uppercase">Choose Large</button>
+</div>
+<!-- Sharing Pot -->
+<div class="bg-surface-container-highest border-bold rounded-xl p-6 sticker-shadow-hover transition-all flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">Sharing</h3>
+<span class="material-symbols-outlined text-primary" style="font-size: 40px;">groups</span>
+</div>
+<p class="text-display-lg font-display-lg mb-6">£17.95</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            Up to 24 picks
+                        </li>
+<li class="flex items-center gap-3 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            2 Signature dressings
+                        </li>
+</ul>
+</div>
+<button class="w-full border-bold bg-white text-primary py-4 rounded-lg sticker-shadow-hover squishy-btn font-label-md text-label-md uppercase transition-all">Choose Sharing</button>
+</div>
+</div>
+</section>
+<!-- Experience Section: Bento Grid Layout -->
+<section class="bg-surface-container border-y-bold py-24">
+<div class="px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
+<div class="mb-12">
+<h2 class="font-headline-lg text-headline-lg text-primary uppercase">The Experience</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl">Part deli counter, part pick 'n' mix. Point to what you want as you move along the counter.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Feature 1 -->
+<div class="md:col-span-2 bg-surface-container-lowest border-bold rounded-xl p-8 sticker-shadow flex flex-col md:flex-row items-center gap-8 relative overflow-hidden group">
+<div class="flex-1 z-10">
+<h4 class="font-headline-md text-headline-md text-primary mb-4 uppercase">The Visual Parade</h4>
+<p class="text-body-md font-body-md text-on-surface-variant mb-6">Our vibrant counters are a feast for the eyes. Fresh colors, bold textures, and the enticing aroma of sustainable street food.</p>
+<div class="flex gap-4">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-4 py-2 rounded-lg border-bold font-label-md text-label-md uppercase">Vegan Friendly</span>
+<span class="bg-primary-fixed text-on-primary-fixed px-4 py-2 rounded-lg border-bold font-label-md text-label-md uppercase">GF Options</span>
+</div>
+</div>
+<div class="w-full md:w-1/2 h-64 md:h-full relative rounded-lg overflow-hidden border-bold">
+<img alt="Vibrant deli counter" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3CPOLIkypUzYAc9Za8DcKzOR5zffB6p0ocNuiHUEzFvr9LV55b81pvi43yfKXCiGJuf9NDhp6jKKegoVaCS2b2G45WZUYcXx7PKn8ifDKUZe30qJCdL3KbIVGyQqFtSd1cKT0TBxrCizZ_JlH44HdsjFzpCHFM8BUfEC63du6m2nIiNneFlrtOQbC_X_X5MRnsAx6LDBg2JoRMRG76g1g6M5dviRUXAgThMawIJgB-6-8mj1x6--AFGLYftAsju3qR3Zv9cYl6lod"/>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="bg-primary text-on-primary border-bold rounded-xl p-8 sticker-shadow flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined mb-4 float-animation" style="font-size: 80px;">ads_click</span>
+<h4 class="font-headline-md text-headline-md mb-4 uppercase">Point &amp; Pick</h4>
+<p class="text-body-md font-body-md opacity-90">No menus, no confusion. Simply point at the ingredients that catch your eye.</p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-secondary-container border-bold text-on-secondary-container rounded-xl p-8 sticker-shadow flex flex-col justify-center">
+<h4 class="font-headline-md text-headline-md mb-4 uppercase">No Weighing!</h4>
+<p class="text-body-md font-body-md mb-6">We don't do scales. Your price is fixed by your pot size. Stuff it to the brim!</p>
+<div class="flex items-center gap-6">
+<div class="flex -space-x-4">
+<div class="w-14 h-14 rounded-lg border-bold bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-size: 32px;">restaurant</span>
+</div>
+<div class="w-14 h-14 rounded-lg border-bold bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-size: 32px;">share_off</span>
+</div>
+</div>
+<p class="font-label-md text-label-md uppercase tracking-wider">Fast &amp; Fair</p>
+</div>
+</div>
+<!-- Feature 4 -->
+<div class="md:col-span-2 bg-surface-container-lowest border-bold rounded-xl p-8 sticker-shadow flex flex-col md:flex-row-reverse items-center gap-8 group">
+<div class="flex-1">
+<h4 class="font-headline-md text-headline-md text-primary mb-4 uppercase">The Finishing Touch</h4>
+<p class="text-body-md font-body-md text-on-surface-variant mb-6">Finish your creation with one of our small-batch dressings. Shaken, drizzled, or on the side—you decide.</p>
+<button class="border-bold text-primary px-8 py-3 rounded-lg font-label-md text-label-md uppercase hover:bg-primary hover:text-on-primary transition-all sticker-shadow-hover">Explore Dressings</button>
+</div>
+<div class="w-full md:w-1/2 h-64 md:h-full relative rounded-lg overflow-hidden border-bold">
+<img alt="Dressing drizzle" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrncUP4el_onjMA3pn2rPevQ7MAvfGwKb3yOP3wGiCthqod_nKqFQvuw_jw6aXcxZgC8yLCiULj4UAD5URRVxuuFMBitPUXmnbFJ7twc6lrMKfjOAp-0Gn3exkOVk__bhBkRGouSwQsJQA_df1xO-3xRRlzVIRR2LsbY3ScfOI_-JYWnrcapwEvy7XrsXMgBb2CQiUGUHgdopPL5Tgk0c4gySUiyJ5_JWmi4eHTkDvM4Cjq6dF_u47l-CYl2lvKZsWfMarCANNukQc"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Find Us Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-24" id="find-us">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-16 items-center">
+<div class="w-full lg:w-1/2">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6 uppercase">Find Us On Tour</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-10">Catch The Pick Pot at the UK's biggest festivals and weekend street food markets. We’re moving fast, so keep an eye on our live map.</p>
+<div class="space-y-6">
+<div class="flex items-start gap-6 p-6 bg-surface-container-lowest border-bold rounded-xl sticker-shadow">
+<div class="bg-tertiary-fixed text-on-tertiary-fixed p-3 rounded-lg border-bold shadow-[3px_3px_0px_0px_black]">
+<span class="material-symbols-outlined">festival</span>
+</div>
+<div>
+<h5 class="font-headline-md text-label-md text-on-surface uppercase">Glastonbury Festival</h5>
+<p class="text-label-md text-on-surface-variant">Silver Hayes Field | June 26-30</p>
+</div>
+</div>
+<div class="flex items-start gap-6 p-6 bg-surface-container-lowest border-bold rounded-xl sticker-shadow">
+<div class="bg-primary-fixed text-on-primary-fixed p-3 rounded-lg border-bold shadow-[3px_3px_0px_0px_black]">
+<span class="material-symbols-outlined">storefront</span>
+</div>
+<div>
+<h5 class="font-headline-md text-label-md text-on-surface uppercase">Seven Dials Market</h5>
+<p class="text-label-md text-on-surface-variant">London, Covent Garden | Every Weekend</p>
+</div>
+</div>
+<div class="flex items-start gap-6 p-6 bg-surface-container-lowest border-bold rounded-xl sticker-shadow">
+<div class="bg-secondary-fixed text-on-secondary-fixed p-3 rounded-lg border-bold shadow-[3px_3px_0px_0px_black]">
+<span class="material-symbols-outlined">stadium</span>
+</div>
+<div>
+<h5 class="font-headline-md text-label-md text-on-surface uppercase">All Points East</h5>
+<p class="text-label-md text-on-surface-variant">Victoria Park, London | August 16-25</p>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/2 h-[500px] rounded-xl border-bold sticker-shadow overflow-hidden relative">
+<div class="absolute top-6 left-6 z-10 bg-white border-bold p-3 rounded-lg sticker-shadow">
+<p class="font-label-md text-label-md text-primary flex items-center gap-2 uppercase">
+<span class="relative flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
+</span>
+                        Live Tracker Active
+                    </p>
+</div>
+<div class="w-full h-full bg-surface-dim">
+<img alt="Map of London" class="w-full h-full object-cover opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPuChuMMMNf4TgFsLgvmlHCHJ2dEQIH0tiuwXSlok_F52gfiSwdojwL8e-tIl0Cewwlvqsabs4-WDycs-jo9JaN7S6_c-rREjDMIXLCq85lz09cHupKSM0vZqFnIaGzUy9BaErrWidoG3jR83L-fJpCbe22PfCtYcrV3suQxGXqPLmwjo-XDNiqqWKm-c8mq4DLEvA-ASbl0NhrVIgVaYmpwjoC3MBqiyEa6N2BzRSXHow4ihNxgCG0hduVMKVLaKUXP8pEo8ZsiTq"/>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-24 text-center">
+<div class="bg-primary text-on-primary border-bold rounded-xl p-16 sticker-shadow max-w-4xl mx-auto relative overflow-hidden">
+<div class="absolute -right-20 -top-20 w-64 h-64 bg-secondary-container rounded-full opacity-20"></div>
+<div class="absolute -left-10 -bottom-10 w-40 h-40 bg-tertiary-container rounded-full opacity-20"></div>
+<h2 class="font-display-lg text-display-lg mb-6 relative z-10 uppercase">Hungry Yet?</h2>
+<p class="text-body-lg font-body-lg mb-10 max-w-lg mx-auto relative z-10 opacity-90">Pre-order for your favorite event and skip the queue. Freshness guaranteed at every stop.</p>
+<div class="flex flex-col md:flex-row justify-center gap-6 relative z-10">
+<button class="bg-secondary-container text-on-secondary-container border-bold px-12 py-5 rounded-lg font-headline-md uppercase sticker-shadow squishy-btn">Pre-Order Now</button>
+<button class="bg-transparent border-bold text-on-primary px-12 py-5 rounded-lg font-headline-md uppercase hover:bg-white hover:text-primary transition-all sticker-shadow">See the Menu</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-high border-t-bold w-full px-margin-mobile md:px-margin-desktop py-16 mt-24">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center md:items-start">
+<div class="text-headline-md font-headline-md text-primary mb-2 uppercase">The Pick Pot</div>
+<p class="text-label-md font-label-md text-on-surface-variant text-center md:text-left">© 2024 The Pick Pot. All ingredients sustainably sourced.</p>
+</div>
+<div class="flex gap-10 flex-wrap justify-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md uppercase" href="#">Instagram</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md uppercase" href="#">Facebook</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md uppercase" href="#">TikTok</a>
+<div class="flex items-center gap-3 text-primary font-bold text-label-md border-bold px-4 py-2 rounded-lg bg-white sticker-shadow uppercase">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">recycling</span>
+                Recyclable
+            </div>
+</div>
+</div>
+</footer>
+</body></html>
